@@ -1,0 +1,144 @@
+@import url("normalize.css");
+@import url("reset.css");
+@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&family=Inspiration&family=Itim&display=swap');
+
+
+body {
+    background-color: #F8B400;
+    font-family: Arial, sans-serif;
+    display: flex;
+    height: 90vh;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 50px 0;
+}
+
+
+main {
+    background-color: white;
+    max-width: 1000px;
+    width: 90%;
+    padding: 50px;
+    border-radius: 20px;
+    
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.5fr;
+    grid-template-rows: auto auto auto auto;
+    gap: 10px 40px;
+
+    box-shadow: 4px 4px 8px 0px rgba(0, 0, 0, 0.25)
+    
+}
+
+
+main h3, main h1, main h2, main p {
+    grid-column: 1 / 2;
+    
+}
+
+
+main h3 {
+    grid-row: 1;
+    font-size: 1.1em;
+    color: #D49E00;
+
+    font-family: "Indie Flower", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+main h1 {
+    grid-row: 2;
+    font-size: 2.5em;
+    font-weight: 700;
+    margin-top: -5px;
+
+    font-family: "Itim", cursive;
+    font-weight: 400;
+    font-style: normal;
+
+}
+
+main h2 {
+    grid-row: 3;
+    font-size: 3.5em;
+    font-weight: normal;
+
+    font-family: "Inspiration", cursive;
+    font-weight: 400;
+    font-style: normal;
+    color: #333;
+    margin-top: -20px;
+    margin-bottom: 20px;
+}
+
+main p {
+    grid-row: 4;
+    font-size: 1.05em;
+    line-height: 1.6;
+    color: #444;
+    margin-bottom: 20px;
+    
+    
+    font-family: "Indie Flower", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+main img {
+    grid-column: 3 / 4;
+    grid-row: 1 / 5;
+
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    
+    background-color: #FFCE3D;
+
+    justify-self: center;
+    align-self: center;
+}
+
+main .button {
+    grid-row: 5;
+    max-width: 100px;
+    display: flex;
+    justify-content: center;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none; 
+    font-size: 1em;
+    gap: 15px;
+
+    font-family: "Indie Flower", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+main .boton1 {
+    background-color: #F8B400; 
+    color: black;
+    border: none;
+
+}
+
+main .boton2 {
+    background-color: white;
+    color: black;
+    border-color: #CCC;
+    border: solid 1px;
+
+}
+
+footer {
+    position: fixed;
+    width: 100%;
+    background-color: rgb(240, 240, 240);
+    text-align: center;
+    padding: 20px 20px;
+    margin-top: 39.25%; 
+    color: rgb(0, 0, 0); 
+    font--size: 1.5em;
+}
